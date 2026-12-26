@@ -46,4 +46,4 @@ Built with Abdallah Mekouar (break feature) and William Abrokwah (auth, dashboar
 Built by [Tania Zbily](https://github.com/tzbily) · Completed December 2026 · McGill Computer Science
 
 
-!Tree demo
+![Tree demo](assets/take-your-time-tree.gif)
