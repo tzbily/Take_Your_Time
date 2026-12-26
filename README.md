@@ -48,3 +48,7 @@ Built by [Tania Zbily](https://github.com/tzbily) · Completed December 2026 · 
 
 ![Tree demo](assets/take-your-time-tree.gif)
 My GrowingTree feature: logging "little wins" grows your tree through 5 stages, from Planted Seed to Blooming Sanctuary Tree.
+
+---
+
+The source code is kept private for academic-integrity reasons (the course runs every year), so this repo showcases the project with screenshots and a demo instead.
